@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+int main(void) {
+    int number, temp, count = 0;
+    long long reversed = 0;
+
+    printf("Enter an integer: ");
+    scanf("%d", &number);
+
+    temp = number;
+
+    if (temp == 0)
+        count = 1;
+
+    while (temp != 0) {
+        int digit = temp % 10;
+        count++;
+        reversed = reversed * 10 + digit;
+        temp /= 10;
+    }
+
+    printf("Number of digits: %d\n", count);
+    printf("Reversed number: %lld\n", reversed);
+
+    return 0;
+}
